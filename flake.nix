@@ -2,7 +2,7 @@
     description = "CalicoN00b's NixOS Config";
 
     inputs = {
-        nixpkgs.url = "nixpkgs/nixos-26.05";
+        nixpkgs.url = "nixpkgs/nixos-26.11";
 
         frc-nix.url = "github:frc4451/frc-nix/season/2026";
 
