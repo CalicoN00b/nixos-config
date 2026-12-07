@@ -7,7 +7,7 @@
         imports = [./_hardware-configuration.nix];
 
         networking.hostName = "legionix";
-        system.stateVersion = "26.05";
+        system.stateVersion = "26.11";
 
         boot.loader.grub = {
             default = "saved";
