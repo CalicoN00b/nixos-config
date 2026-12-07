@@ -49,10 +49,12 @@
             yt-dlp
         ];
 
-        # This doesn't belong anywhere specific so it will go here
+        # Misc options that don't really belong anywhere else
         hardware = {
             graphics.enable = true;
             bluetooth.enable = true;
         };
+
+        zramSwap.enable = true;
     };
 }

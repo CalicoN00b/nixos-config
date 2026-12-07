@@ -14,6 +14,8 @@
                 };
 
                 efi.canTouchEfiVariables = true;
+
+                systemd-boot.configurationLimit = 5;
             };
 
             plymouth = {
