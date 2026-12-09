@@ -4,7 +4,7 @@
     inputs = {
         nixpkgs.url = "nixpkgs/nixos-26.11";
 
-        frc-nix.url = "github:frc4451/frc-nix/season/2026";
+        frc-nix.url = "github:frc4451/frc-nix/season/2027";
 
         flake-parts.url = "github:hercules-ci/flake-parts";
         import-tree.url = "github:denful/import-tree";
