@@ -12,6 +12,8 @@ Rectangle {
 
     color: Colors.base
 
+    visible: !NetworkManager.ethernetConnected
+
     border {
         width: 2
         color: NetworkManager.getColor()

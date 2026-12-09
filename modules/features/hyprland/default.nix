@@ -84,7 +84,7 @@
                     local result = handle:read("*l") -- Read the first line
                     handle:close()
                     if result then
-                        Hostname = result:gsub("%s+", "") -- Remove whitespace/newlines
+                        hostname = result:gsub("%s+", "") -- Remove whitespace/newlines
                     end
                 end
 
