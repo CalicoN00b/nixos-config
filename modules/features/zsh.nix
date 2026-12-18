@@ -14,13 +14,20 @@
                 zsh = self'.packages.zsh;
             })
         ];
-        programs.zsh = {
-            enable = true;
-            enableCompletion = true;
-            enableBashCompletion = true;
-            autosuggestions.enable = true;
-            syntaxHighlighting.enable = true;
-            histSize = 10000;
+        programs = {
+            zsh = {
+                enable = true;
+                enableCompletion = true;
+                enableBashCompletion = true;
+                autosuggestions.enable = true;
+                syntaxHighlighting.enable = true;
+                histSize = 10000;
+            };
+
+            starship = {
+                enable = true;
+                package = self'.packages.starship;
+            };
         };
         users.defaultUserShell = pkgs.zsh;
     });
@@ -60,7 +67,7 @@
                         ${lib.getExe pkgs.nix-your-shell} zsh | source /dev/stdin
                     fi
 
-                    eval "$(${lib.getExe self'.packages.starship} init zsh)"
+                    # eval "$(${lib.getExe self'.packages.starship} init zsh)"
                     eval "$(${lib.getExe pkgs.devenv} hook zsh)"
 
                     bindkey -v
