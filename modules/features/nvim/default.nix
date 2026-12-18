@@ -31,7 +31,7 @@
                     nixd
 
                     # CPP Language Server and Formatter (clangd and clang-format)
-                    libclang
+                    clang
                 ]
                 ++ [
                     # Nix Formatter
