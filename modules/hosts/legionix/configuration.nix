@@ -14,8 +14,21 @@
             useOSProber = true;
         };
 
-        hardware.nvidia = {
-            open = true;
-        };
+        # services.xserver.videoDrivers = [
+        #     "nvidia"
+        # ];
+
+        # hardware.nvidia = {
+        #     open = false;
+        #     gsp.enable = true;
+        #     branch = "stable";
+        #     nvidiaSettings = true;
+        #     modesetting.enable = true;
+        #     prime = {
+        #         sync.enable = true;
+        #         intelBusId = "PCI:0@0:2:0";
+        #         nvidiaBusId = "PCI:2@0:0:0";
+        #     };
+        # };
     };
 }
