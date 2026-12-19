@@ -5,5 +5,10 @@
 
         boot.zfs.forceImportRoot = false;
         nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
+
+        services.displayManager.autoLogin = {
+            enable = true;
+            user = "igalaviz";
+        };
     };
 }

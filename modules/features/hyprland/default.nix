@@ -77,7 +77,7 @@
                 require("animations")
 
                 local handle = io.popen("hostname")
-                local hostname = "twinkbook" -- Default fallback
+                local hostname = "nohost" -- Default fallback
 
                 -- If there is a hostname at all
                 if handle then
@@ -88,7 +88,9 @@
                     end
                 end
 
-                require(hostname)
+                if (hostname ~= "nohost") then
+                    require(hostname)
+                end
             '';
 
             lua.dirs = [
