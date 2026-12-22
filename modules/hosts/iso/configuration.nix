@@ -8,7 +8,7 @@
 
         services.displayManager.autoLogin = {
             enable = true;
-            user = "igalaviz";
+            user = "nixos";
         };
     };
 }

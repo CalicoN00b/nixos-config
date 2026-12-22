@@ -77,7 +77,7 @@
                 require("animations")
 
                 local handle = io.popen("hostname")
-                local hostname = "nohost" -- Default fallback
+                local hostname = "nixos" -- Default fallback
 
                 -- If there is a hostname at all
                 if handle then
@@ -88,7 +88,9 @@
                     end
                 end
 
-                if (hostname ~= "nohost") then
+                -- This does mean a system needs to define a non-default hostname
+                -- This just protects against the errors when using the iso
+                if (hostname ~= "nixos") then
                     require(hostname)
                 end
             '';
