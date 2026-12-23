@@ -74,7 +74,7 @@
                     bindkey '^R' history-incremental-search-backward
                     bindkey '^S' history-incremental-search-forward
 
-                    ${lib.getExe pkgs.fastfetch}
+                    ${lib.getExe self'.packages.fastfetch}
                 '';
             };
 

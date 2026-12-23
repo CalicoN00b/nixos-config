@@ -10,6 +10,7 @@
             btop
             yazi
             neovim
+            fastfetch
         ];
 
         environment.systemPackages = [

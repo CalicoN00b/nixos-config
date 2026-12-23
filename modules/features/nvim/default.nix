@@ -45,8 +45,8 @@
             flags = let
                 config-file = builtins.toFile "config.toml" ''
                     indentation = "FourSpaces"
-                    space_around_brackets = true
-                    preserve_one_line_attr_sets = false
+                    # space_around_brackets = true
+                    # preserve_one_line_attr_sets = false
                 '';
             in {
                 "--experimental-config" = config-file;
